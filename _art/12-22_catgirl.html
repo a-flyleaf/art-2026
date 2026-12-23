@@ -8,7 +8,7 @@ date: 2026-12-22
 typ: b3d
 main: catgirl_06-ezgif-upscaled.gif
 alt: >-
-  A deerlike creature sitting in an otherwise-empty bus. Dark, liminal lighting, with a flashlight-esque spotlight on the animal's head. In contrast to the rendered 3D scenery, the animal is a flat silhouette.
+  A lineless neon anthropomorphic cat, wielding a baseball bat like an idle animation.
 img-class: vert
 
 cp: |-
@@ -17,16 +17,21 @@ cp: |-
 
 css: "
 	#main{background:linear-gradient(#0d0600,#181818);}
+	
 	#b3d details{padding:0; overflow:hidden;}
 	summary{padding:.5em 1em; line-height:1.5;}
 	blockquote{background:#0d0600; font-family:consolas,monospace;}
 	blockquote ul{padding:.75em 1em 1em; margin-left:1em;}
 	blockquote li{margin:.25em 0; font-size:.75em; line-height:1.5;}
 	blockquote hr{margin:-1em 0 -.75em 1em;} blockquote hr::after{content:'----'; color:#808080; font-size:.75em;}
+	
+	figure+figure{margin-top:-1em !important;}
+	#two .fg{margin:.25em;}
+	/*via blockydob2*/ #b3d .big{padding:0 1em;}
 "
 ---
 <div class="wrap" markdown="1">
-One random sleepless night in October, I got reminded of an old trend where people take their favorite characters and smush them together. Felt like doing it again, cranked up the Simplify Design lever so high you probably can't recognize the parts anymore (which was deliberate), and landed on a catgirl. Thought she'd make good modeling practice!
+One random sleepless night in October, I got reminded of an old trend where people take their favorite characters and smush them together. Felt like doing it again, cranked up the Simplify Design lever so high you probably can't recognize the parts anymore (which was deliberate), and landed on a catgirl. Thought she'd make good 3D practice!
 
 <details><summary>Here are some abridged brainstorming notes, if you want to see me being the most predictable person on the planet.</summary>
 <blockquote markdown="1">
@@ -44,4 +49,50 @@ One random sleepless night in October, I got reminded of an old trend where peop
 - eyepatch maybe... crooked bandana? She Has To Aura Farm
 </blockquote>
 </details>
+
+Most of these concepts did not make it to model.
+
+<figure><a href="{%include url.html%}/assets/art/catgirl_concept-a1021.jpg" class="fg"><img src="{%include url.html%}/assets/art/catgirl_concept-a1021.jpg" alt="initial concept sketches"></a></figure>
+<figure><a href="{%include url.html%}/assets/art/catgirl_concept-b1021.jpg" class="fg"><img src="{%include url.html%}/assets/art/catgirl_concept-b1021.jpg" alt="more concept sketches"></a>
+<figcaption markdown="1">
+<small>There was a bit of a back-and-forth with the sketchfiles here. Don't mind the chickenscratch.</small>
+</figcaption></figure>
+
+I probably absolutely definitely should have solved both the pose and palette in advance, but they ended up getting winged. As did the proportions. The model was easy enough, but it is very easy for me to get lost in the vertex-pushing sauce and subsequently overlook larger-scale issues.
+
+<figure><a href="{%include url.html%}/assets/art/catgirl_concept-c1024.jpg" class="fg"><img src="{%include url.html%}/assets/art/catgirl_concept-c1024.jpg" alt="traceover of the initial model, with some proportion changes noted"></a></figure>
+
+After this I switched focus, ended up [polishing an older anthro](blockydob2), and... didn't return for a month! Most of the November changes were misadventures in rigging and other fiddly changes, which as ever do not make for great WIP previews.
+
+<figure><a href="{%include url.html%}/assets/art/catgirl_02.jpg" class="fg"><img src="{%include url.html%}/assets/art/catgirl_02.jpg" alt="T-pose of the catgirl in a void, now with color"></a>
+<figcaption markdown="1">
+<small>Here's the file as I left it that session, ft. a gun emoji nerf gun that ended up not being used.</small>
+</figcaption></figure>
+
+It then got put aside for a*nother* month, because I didn't feel like modeling a bigger weapon but didn't know what to do with the tiny gun. I also wanted to animate her somehow, but had no ideas for that, either :V
+
+Anyway, fast-forward to December. Inertia be darned. Magic detail GIFs, in which I had no idea what to do with the background.
+</div>
+
+<figure id="two"><a href="{%include url.html%}/assets/art/catgirl_04-240ms.gif" class="fg"><img src="{%include url.html%}/assets/art/catgirl_04-240ms.gif" alt="animated GIF version, standing in a (lighter purple) void, now with the baseball bat used in the final render"></a><a href="{%include url.html%}/assets/art/catgirl_05-240ms.gif" class="fg"><img src="{%include url.html%}/assets/art/catgirl_05-240ms.gif" alt="second GIF, now with background"></a>
+<figcaption markdown="1" class="wrap">
+<small>At one point I "fixed" the bat handle sliding, but then thought it lacked character & reverted the whole thing. Adds Character™. It got kinda lost with the camera movement anyway...!</small>
+</figcaption></figure>
+
+<div class="wrap" markdown="1">
+Interpolation management is a pain but fully-linear movement looks stiff, so I went for a super limited framerate. Slapped on the camera movement in the final to show off that it is, in fact, A Three-Dimensional Model, despite the intentionally-flat style.
+
+The bat is a recycled model from [2022](https://a-flyleaf.github.io/ygbtdm/gallery/roundups/2022-09), but re-shaped to actually look like a bat and not a bottle (which is, mind, a deliberate stylization for that context).
+
+Background and ground are a default noise texture, with a bunch of overlays on top. Not too many resources to link this time, but here's the three: [custom constraints on Rigify](https://blender.stackexchange.com/questions/178227/customizing-the-rigify-meta-rig-constraints-custom-drivers-whats-the-soluti); [re-generating the rig without losing the animation](https://www.reddit.com/r/blender/comments/1bj0pex/i_want_to_regenerate_a_rigify_rig_but_keep_the/); and [gradient node theft](https://blender.stackexchange.com/questions/284124/how-to-get-proper-gradient-map).
+</div>
+
+<figure><div class="big"><a href="{%include url.html%}/assets/art/catgirl_06-wipscreen.jpg" class="fg"><img src="{%include url.html%}/assets/art/catgirl_06-wipscreen.jpg" alt="screenshot of the Blender UI, showcasing the following views: render in front view, viewport perspective with random material colors, nodes for the background, and an animation timeline (Dope Sheet) with keyframes visible"></a></div>
+<figcaption markdown="1" class="wrap">
+<small>No, her feet don't touch the ground! I spent far too long positioning the signature text right.</small>
+</figcaption></figure>
+
+
+<div class="wrap" markdown="1">
+The tail turned out a little funky in some frames, but I messed up something in [the NLA editor](https://www.youtube.com/watch?v=Vud9Ora9IwE) and fixing it would basically mean re-animating that whole part, so. We're calling this done as-is!! I'm just glad to get this out of my folders \o/
 </div>
